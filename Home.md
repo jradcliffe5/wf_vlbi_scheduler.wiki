@@ -1,0 +1,1 @@
+This piece of software is to describe the wide-field VLBI scheduling and simulation software that has been developed as part of the EVN GOODS-N, SPARCS and COSMOS projects by Jack Radcliffe. The usage of this code is to provide a couple of methods of 
